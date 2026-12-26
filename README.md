@@ -1,6 +1,6 @@
 # EduCanteen API – STLab04 (API & REST API Testing)
 
-- **MSSV:** 23110164 – **Họ tên:** Lương Thị Thu Huyền – **Lớp:** [điền lớp]
+- **MSSV:** 23110164 – **Họ tên:** Lương Thị Thu Huyền 
 - **Notebook đã chạy:** `23110164_LuongThiThuHuyen_STLab04.ipynb`
 - **Báo cáo:** `23110164_LuongThiThuHuyen_STLab04.pdf`
 
@@ -39,6 +39,6 @@ python run_report.py v1 canteen_api_v1     # 201 PASS, 15 FAIL  -> reports/v1
 python run_report.py v2 canteen_api        # 216 PASS           -> reports/v2
 python run_mutants.py                      # bảng mutant
 ```
-Các tài khoản trên là tài khoản giả của API học tập (khai báo trong `canteen_api.py`), không phải bí mật thật.
+
 Mỗi lượt chạy phải bật API mới (`run_report.py` tự làm): test khóa tài khoản dùng SV3 và chỉ chạy đúng một lần trên mỗi phiên API.
 Chạy pytest tay: bật `uvicorn canteen_api:app --port 8000`, đặt `API_BASE` nếu dùng cổng khác, rồi `pytest -q`.
