@@ -1,0 +1,10 @@
+﻿mutant,mô tả,bộ đầy đủ,số test đỏ,REQ phát hiện,test phát hiện đầu tiên,chỉ status
+M1,line_total = quantity + price (không nhân),KILLED,5,REQ-08,test_positive_create_order_returns_201_pending_with_correct_totals,SURVIVED
+M2,cho đặt vượt tồn kho đúng 1 phần,KILLED,5,REQ-09,test_negative_over_stock_returns_409_with_dish_id[0-1],SURVIVED
+M3,STUDENT tạo được món,KILLED,1,REQ-05,test_negative_student_gets_403_and_data_unchanged[POST],SURVIVED
+M4,giá tối đa 250.000 thay vì 200.000,KILLED,1,REQ-06,test_negative_invalid_value_returns_422_with_field[price-201000],SURVIVED
+M5,khóa sau 4 lần sai thay vì 3,KILLED,1,REQ-04,test_negative_lockout_after_3_wrong_passwords_returns_429,SURVIVED
+M6,hủy đơn không trả lại kho,KILLED,4,REQ-11,test_positive_owner_cancel_returns_200_cancelled_and_restores_stock,SURVIVED
+M7,xem đơn không kiểm tra chủ sở hữu,KILLED,2,REQ-10,test_negative_other_student_gets_403_and_no_order_data,SURVIVED
+M8,DELETE trả 200 thay vì 204,KILLED,3,REQ-07,test_positive_delete_returns_204_then_get_returns_404,KILLED
+M9,available=true lọc cả món stock 0,KILLED,2,REQ-02,test_positive_available_true_returns_only_in_stock,SURVIVED

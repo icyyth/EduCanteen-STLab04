@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+.pytest_cache/
+.venv/
+reports.zip
+canteen_api_mut.py
+blocked.xml
+mutant_junit.xml
+.env

@@ -1,0 +1,23 @@
+"""Bộ test 'chỉ kiểm tra mã trạng thái': chạy nhanh, nhìn xanh, nhưng bỏ sót lỗi (dùng ở phần mutant)."""
+from conftest import dish_payload
+
+
+class TestStatusOnly:
+    def test_list(self, api):
+        assert api.get("/dishes").status_code == 200
+
+    def test_detail(self, api):
+        assert api.get("/dishes/1").status_code == 200
+
+    def test_create(self, create_dish):
+        assert create_dish().status_code == 201
+
+    def test_order(self, order, sv1_headers):
+        assert order(sv1_headers, [{"dish_id": 1, "quantity": 1}]).status_code == 201
+
+    def test_cancel(self, api, order, sv1_headers):
+        oid = order(sv1_headers, [{"dish_id": 1, "quantity": 1}]).json()["id"]
+        assert api.post(f"/orders/{oid}/cancel", headers=sv1_headers).status_code == 200
+
+    def test_delete(self, api, staff_headers, new_dish):
+        assert api.delete(f"/dishes/{new_dish['id']}", headers=staff_headers).status_code == 204

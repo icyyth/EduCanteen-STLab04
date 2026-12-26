@@ -1,0 +1,76 @@
+...............FFF................FF............................F....... [ 33%]
+........................................................................ [ 66%]
+...........F.F................F..........F..................FFFFF....... [100%]
+=================================== FAILURES ===================================
+E   AssertionError: expected 422, got 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+/home/claude/run4/stlab04_assignment/conftest.py:64: AssertionError: expected 422, got 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   AssertionError: expected 422, got 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+/home/claude/run4/stlab04_assignment/conftest.py:64: AssertionError: expected 422, got 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   AssertionError: expected 422, got 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+/home/claude/run4/stlab04_assignment/conftest.py:64: AssertionError: expected 422, got 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   assert True is False
+/home/claude/run4/stlab04_assignment/test_dishes.py:108: assert True is False
+E   assert True is False
+/home/claude/run4/stlab04_assignment/test_dishes.py:115: assert True is False
+E   AssertionError: expected 403, got 204: 
+    assert 204 == 403
+     +  where 204 = <Response [204]>.status_code
+/home/claude/run4/stlab04_assignment/conftest.py:64: AssertionError: expected 403, got 204:
+E   assert 8 == 10
+     +  where 8 = stock_of(<conftest.ApiClient object at 0x7f137eb68ad0>, 83)
+/home/claude/run4/stlab04_assignment/test_orders.py:138: assert 8 == 10
+E   assert 8 == 10
+     +  where 8 = stock_of(<conftest.ApiClient object at 0x7f137eb68ad0>, 87)
+/home/claude/run4/stlab04_assignment/test_orders.py:144: assert 8 == 10
+E   AssertionError: expected 403, got 200: {"id":28,"student_id":1,"status":"CANCELLED","items":[{"dish_id":103,"quantity":4,"unit_price":25000,"line_total":100000}],"total":100000,"created_at":"2026-12-26T05:00:58+00:00"}
+    assert 200 == 403
+     +  where 200 = <Response [200]>.status_code
+/home/claude/run4/stlab04_assignment/conftest.py:64: AssertionError: expected 403, got 200: {"id":28,"student_id":1,"status":"CANCELLED","items":[{"dish_id":103,"quantity":4,"unit_price":25000,"line_total":100000}],"total":100000,"created_at":"2026-12-26T05:00:58+00:00"}
+E   AssertionError: expected 409, got 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 == 409
+     +  where 500 = <Response [500]>.status_code
+/home/claude/run4/stlab04_assignment/conftest.py:64: AssertionError: expected 409, got 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   AssertionError: GET /dishes?limit=abc -> 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+/home/claude/run4/stlab04_assignment/test_orders.py:355: AssertionError: GET /dishes?limit=abc -> 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   AssertionError: GET /dishes?limit= -> 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+/home/claude/run4/stlab04_assignment/test_orders.py:355: AssertionError: GET /dishes?limit= -> 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   AssertionError: GET /dishes?limit=1.5 -> 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+/home/claude/run4/stlab04_assignment/test_orders.py:355: AssertionError: GET /dishes?limit=1.5 -> 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   AssertionError: GET /dishes?page=abc&limit=xyz -> 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+/home/claude/run4/stlab04_assignment/test_orders.py:355: AssertionError: GET /dishes?page=abc&limit=xyz -> 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   AssertionError: GET /dishes/%C2%B2 -> 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+/home/claude/run4/stlab04_assignment/test_orders.py:355: AssertionError: GET /dishes/%C2%B2 -> 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+- Generated html report: file:///home/claude/run4/stlab04_assignment/reports/v1/pytest_report.html -
+=========================== short test summary info ============================
+FAILED test_dishes.py::TestReq01Pagination::test_negative_invalid_limit_returns_422[abc]
+FAILED test_dishes.py::TestReq01Pagination::test_negative_invalid_limit_returns_422[]
+FAILED test_dishes.py::TestReq01Pagination::test_negative_invalid_limit_returns_422[1.5]
+FAILED test_dishes.py::TestReq03DishDetail::test_edge_seed_dish_without_stock_is_unavailable
+FAILED test_dishes.py::TestReq03DishDetail::test_edge_available_flips_at_stock_boundary[0-False]
+FAILED test_staff.py::TestReq05StaffOnly::test_negative_student_gets_403_and_data_unchanged[DELETE]
+FAILED test_orders.py::TestReq09Stock::test_negative_partial_failure_deducts_nothing[ok_line_first]
+FAILED test_orders.py::TestReq09Stock::test_negative_unknown_dish_after_valid_line_deducts_nothing
+FAILED test_orders.py::TestReq11Cancel::test_negative_other_student_cancel_returns_403_and_order_unchanged
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_missing_status_on_done_order_returns_409_not_5xx
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_client_mistakes_never_return_5xx[GET /dishes?limit=abc]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_client_mistakes_never_return_5xx[GET /dishes?limit=]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_client_mistakes_never_return_5xx[GET /dishes?limit=1.5]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_client_mistakes_never_return_5xx[GET /dishes?page=abc&limit=xyz]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_client_mistakes_never_return_5xx[GET /dishes/%C2%B2]
+15 failed, 201 passed in 1.41s
